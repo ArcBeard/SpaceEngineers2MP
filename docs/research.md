@@ -40,8 +40,8 @@ This is a summary, not legal advice. Read the EULA before publishing.
 
 - **SE2MP**: open beta with player-hosted worlds and dedicated servers. Its site says 21 of 25 tracked features work, and that mined terrain does not sync to joiners. A critic's blog says it is closed source and charges for server hosting; not independently confirmed.
 - **Space Engineers 2 Together** (HerrDrobot): alpha, targets host plus 3 clients.
-- **SE2Online** (ATLAS-0321): describes itself as open source. README could not be read, so its state is unknown.
-- **SE2-Tether** (Blean69): describes itself as a multiplayer plugin. Page could not be read.
+- **SE2 Online** (yellow51; the ATLAS-0321 repo is an older copy): free, source available, actively updated, with co-op hosting and dedicated servers. Its licence allows changes and free sharing but bars charging money. See [feasibility.md](feasibility.md).
+- **SE2-Tether** (Blean69): its repo could not be read.
 
 ## Implications
 
@@ -62,5 +62,5 @@ This is a summary, not legal advice. Read the EULA before publishing.
 - https://se2mp.com/
 - https://yellow51.dev/blog/space-engineers-2-multiplayer-mod
 - https://github.com/HerrDrobot/Space-Engineers-2-Together
-- https://github.com/ATLAS-0321/SE2Online
+- https://github.com/yellow5111/SE2Online
 - https://github.com/Blean69/SE2-Tether

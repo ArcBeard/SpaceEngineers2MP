@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+# Machine-specific path to the game install
+Game2Dir.local.props
+# Game files and decompiled source must never be committed (SE2 EULA 9A)
+decompiled/
+api-cache/
